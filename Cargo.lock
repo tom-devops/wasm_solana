@@ -6110,7 +6110,7 @@ dependencies = [
  "solana-pubkey",
  "solana-rayon-threadlimit",
  "solana-rent-collector",
- "solana-reward-info",
+ "solana-reward-info 2.2.1",
  "solana-sha256-hasher",
  "solana-slot-hashes",
  "solana-svm-transaction",
@@ -8261,7 +8261,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4f6f9113c6003492e74438d1288e30cffa8ccfdc2ef7b49b9e816d8034da18cd"
 dependencies = [
  "solana-pubkey",
- "solana-reward-info",
+ "solana-reward-info 2.2.1",
 ]
 
 [[package]]
@@ -8281,6 +8281,16 @@ name = "solana-reward-info"
 version = "2.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "18205b69139b1ae0ab8f6e11cdcb627328c0814422ad2482000fa2ca54ae4a2f"
+dependencies = [
+ "serde",
+ "serde_derive",
+]
+
+[[package]]
+name = "solana-reward-info"
+version = "3.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "82be7946105c2ee6be9f9ee7bd18a068b558389221d29efa92b906476102bfcc"
 dependencies = [
  "serde",
  "serde_derive",
@@ -8571,7 +8581,7 @@ dependencies = [
  "solana-rent",
  "solana-rent-collector",
  "solana-rent-debits",
- "solana-reward-info",
+ "solana-reward-info 2.2.1",
  "solana-runtime-transaction",
  "solana-sdk-ids",
  "solana-secp256k1-program",
@@ -8704,7 +8714,7 @@ dependencies = [
  "solana-rent-collector",
  "solana-rent-debits",
  "solana-reserved-account-keys",
- "solana-reward-info",
+ "solana-reward-info 2.2.1",
  "solana-sanitize",
  "solana-sdk-ids",
  "solana-sdk-macro",
@@ -9601,7 +9611,7 @@ dependencies = [
  "solana-message",
  "solana-program-option",
  "solana-pubkey",
- "solana-reward-info",
+ "solana-reward-info 2.2.1",
  "solana-sdk-ids",
  "solana-signature",
  "solana-stake-interface",
@@ -9634,7 +9644,7 @@ dependencies = [
  "solana-account-decoder-client-types",
  "solana-commitment-config",
  "solana-message",
- "solana-reward-info",
+ "solana-reward-info 2.2.1",
  "solana-signature",
  "solana-transaction",
  "solana-transaction-context",
@@ -9659,7 +9669,7 @@ dependencies = [
  "solana-hash",
  "solana-message",
  "solana-pubkey",
- "solana-reward-info",
+ "solana-reward-info 3.0.0",
  "solana-signature",
  "solana-transaction",
  "solana-transaction-context",
@@ -9692,7 +9702,7 @@ dependencies = [
  "solana-message",
  "solana-program-option",
  "solana-pubkey",
- "solana-reward-info",
+ "solana-reward-info 3.0.0",
  "solana-sdk-ids",
  "solana-signature",
  "solana-stake-interface",
